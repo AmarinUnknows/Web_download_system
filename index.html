@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>https://discord.gg/U23dz77xSD</title>
+    <link rel="icon" type="image/png" href="20240906_050854.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="20240906_050854.png" alt="Portfolio Logo" class="logo-image">
+                <span>Download Productions</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-text="nav.home">หน้าแรก</a></li>
+                <li><a href="#gallery" class="nav-link" data-text="nav.gallery">ผลงาน</a></li>
+                <li><a href="#downloads" class="nav-link" data-text="nav.downloads">ดาวน์โหลด</a></li>
+                <li><a href="#contact" class="nav-link" data-text="nav.contact">ติดต่อ</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="th" onclick="switchLanguage('th')">
+                    <i class="fas fa-globe"></i> TH
+                </button>
+                <button class="lang-btn" data-lang="en" onclick="switchLanguage('en')">
+                    <i class="fas fa-globe"></i> EN
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Program Productions</span>
+                </h1>
+                <p class="hero-subtitle" data-text="hero.subtitle"></p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('gallery')" data-text="hero.viewWork">
+                        <i class="fas fa-eye"></i>
+                        ดูผลงาน
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('downloads')" data-text="hero.download">
+                        <i class="fas fa-download"></i>
+                        ดาวน์โหลด
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-elements">
+                    <div class="floating-card">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title" data-text="gallery.title">ผลงานของเรา</h2>
+            <div class="gallery-tabs">
+                <button class="tab-btn active" data-tab="images" data-text="gallery.tabs.images">รูปภาพ</button>
+                <button class="tab-btn" data-tab="videos" data-text="gallery.tabs.videos">วิดีโอ</button>
+                <button class="tab-btn" data-tab="projects" data-text="gallery.tabs.projects">โปรเจค</button>
+            </div>
+            
+            <!-- Image Gallery -->
+            <div id="images" class="gallery-content active">
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-src="[1] VGC.png">
+                        <img src="[1] VGC.png" alt="Task Manager Pro">
+                        <div class="gallery-overlay">
+                            <h3 data-text="gallery.projects.project1.title">โปรเจค 1</h3>
+                            <p data-text="gallery.projects.project1.description">แอปพลิเคชันจัดการงาน</p>
+                            <button class="view-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-src="[2] VGC.png">
+                        <img src="[2] VGC.png" alt="Puzzle Game">
+                        <div class="gallery-overlay">
+                            <h3 data-text="gallery.projects.project2.title">โปรเจค 2</h3>
+                            <p data-text="gallery.projects.project2.description">ระบบจัดการข้อมูล</p>
+                            <button class="view-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-src="[3] VGC.png">
+                        <img src="[3] VGC.png" alt="Data Analyzer">
+                        <div class="gallery-overlay">
+                            <h3 data-text="gallery.projects.project3.title">โปรเจค 3</h3>
+                            <p data-text="gallery.projects.project3.description">เกมส์ออนไลน์</p>
+                            <button class="view-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Gallery -->
+            <div id="videos" class="gallery-content">
+                <div class="video-grid">
+                    <div class="video-item">
+                        <div class="video-thumbnail" data-video-id="ZiApZnpp7dE">
+                            <img src="[1] VGC.png" alt="VGC BYPASS Demo">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-options">
+                                <button class="video-option-btn" onclick="openVideoInModal('ZiApZnpp7dE')" title="เล่นในเว็บไซต์">
+                                    <i class="fas fa-play-circle"></i>
+                                </button>
+                                <button class="video-option-btn" onclick="openVideoInNewTab('ZiApZnpp7dE')" title="เปิดใน YouTube">
+                                    <i class="fab fa-youtube"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 data-text="gallery.videos.demo1.title">Demo VGC BYPASS</h3>
+                        <p data-text="gallery.videos.demo1.description">การใช้งานเครื่องมือ VGC BYPASS</p>
+                    </div>
+                    <div class="video-item">
+                        <div class="video-thumbnail">
+                            <img src="[2] VGC.png" alt="Puzzle Game Demo">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <h3 data-text="gallery.videos.demo2.title">Demo โปรแกรม 2</h3>
+                        <p data-text="gallery.videos.demo2.description">การใช้งานแอปพลิเคชันมือถือ</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Gallery -->
+            <div id="projects" class="gallery-content">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="[1] VGC.png" alt="Task Manager Pro Screenshot">
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 data-text="gallery.projectCards.taskManager.title">Task Manager Pro</h3>
+                        <p data-text="gallery.projectCards.taskManager.description">แอปพลิเคชันจัดการงานที่ทันสมัยและใช้งานง่าย</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">Assembly</span>
+                            <span class="tech-tag">WinAPI</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="[2] VGC.png" alt="Puzzle Game Screenshot">
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <h3 data-text="gallery.projectCards.puzzleGame.title">Puzzle Game</h3>
+                        <p data-text="gallery.projectCards.puzzleGame.description">เกมส์ปริศนาที่ท้าทายและสนุกสนาน</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">DirectX</span>
+                            <span class="tech-tag">Memory</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="[3] VGC.png" alt="Data Analyzer Screenshot">
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-syringe"></i>
+                        </div>
+                        <h3 data-text="gallery.projectCards.dataAnalyzer.title">Data Analyzer</h3>
+                        <p data-text="gallery.projectCards.dataAnalyzer.description">เครื่องมือวิเคราะห์ข้อมูลที่มีประสิทธิภาพ</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">Injection</span>
+                            <span class="tech-tag">Bypass</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads Section -->
+    <section id="downloads" class="downloads">
+        <div class="container">
+            <h2 class="section-title" data-text="downloads.title">ดาวน์โหลดโปรแกรม</h2>
+            <div class="downloads-grid">
+                <div class="download-card">
+                    <div class="download-image">
+                        <img src="[1] VGC.png" alt="Task Manager Pro Screenshot">
+                    </div>
+                    <div class="download-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 data-text="downloads.programs.taskManager.title">Task Manager Pro</h3>
+                    <p data-text="downloads.programs.taskManager.description">แอปพลิเคชันจัดการงานที่ครบครัน</p>
+                    <div class="download-info">
+                        <span class="version">v0.1</span>
+                        <span class="size">3.46 MB</span>
+                        <span class="downloads-count"><span data-text="downloads.programs.taskManager.downloadCount">ดาวน์โหลด</span></span>
+                    </div>
+                    <div class="download-buttons">
+                        <button class="btn btn-primary download-btn" data-file="Download_Bypass +0.1.exe" data-text="downloads.programs.taskManager.downloadBtn">
+                            <i class="fas fa-download"></i>
+                            ดาวน์โหลด Windows
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="download-card">
+                    <div class="download-image">
+                        <img src="[2] VGC.png" alt="Puzzle Game Screenshot">
+                    </div>
+                    <div class="download-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3 data-text="downloads.programs.puzzleGame.title">Puzzle Game</h3>
+                    <p data-text="downloads.programs.puzzleGame.description">เกมส์ปริศนาที่สนุกและท้าทาย</p>
+                    <div class="download-info">
+                        <span class="version">v0.1</span>
+                        <span class="size">1.20 MB</span>
+                        <span class="downloads-count"><span data-text="downloads.programs.puzzleGame.downloadCount">ดาวน์โหลด</span></span>
+                    </div>
+                    <div class="download-buttons">
+                        <button class="btn btn-primary download-btn" data-file="bhop.exe" data-text="downloads.programs.puzzleGame.downloadBtn">
+                            <i class="fas fa-download"></i>
+                            ดาวน์โหลด Windows
+                        </button>
+                        <button class="btn btn-secondary" data-text="downloads.programs.puzzleGame.detailsBtn">
+                            <i class="fas fa-info-circle"></i>
+                            รายละเอียด
+                        </button>
+                    </div>
+                </div>
+
+                <div class="download-card">
+                    <div class="download-image">
+                        <img src="[3] VGC.png" alt="Data Analyzer Screenshot">
+                    </div>
+                    <div class="download-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3 data-text="downloads.programs.dataAnalyzer.title">Data Analyzer</h3>
+                    <p data-text="downloads.programs.dataAnalyzer.description">เครื่องมือวิเคราะห์ข้อมูลขั้นสูง</p>
+                    <div class="download-info">
+                        <span class="version">v0.1</span>
+                        <span class="size">3.61 MB</span>
+                        <span class="downloads-count"><span data-text="downloads.programs.dataAnalyzer.downloadCount">ดาวน์โหลด</span></span>
+                    </div>
+                    <div class="download-buttons">
+                        <button class="btn btn-primary download-btn" data-file="injector.exe" data-text="downloads.programs.dataAnalyzer.downloadBtn">
+                            <i class="fas fa-download"></i>
+                            ดาวน์โหลด Windows
+                        </button>
+                        <button class="btn btn-secondary" data-text="downloads.programs.dataAnalyzer.detailsBtn">
+                            <i class="fas fa-info-circle"></i>
+                            รายละเอียด
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-text="contact.title">ติดต่อเรา</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>soon!</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>soon!</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Bangkok, Thailand</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Image Viewer -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <!-- Modal for Video Viewer -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content video-modal-content">
+            <span class="close video-close">&times;</span>
+            <div class="video-container">
+                <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-text="footer.copyright">&copy; 2024 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="languages.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
